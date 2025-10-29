@@ -1,0 +1,7 @@
+{
+  "name": "Garden Genius",
+  "description": "A gardening assistant app that identifies plants from a photo using Gemini and provides detailed care instructions through an interactive chat.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
